@@ -20,6 +20,7 @@ A curated list of awesome frontend development resources
 - https://github.com/kentcdodds/ama
 
 ## Audio
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) - Offline browser WebCodecs + WebGL2 audio visualizer, spectrum/LUFS analyzer, and audio latency tester (zero uploads).
 - [Tone.js](https://github.com/Tonejs/Tone.js/) - A Web Audio framework for making interactive music in the browser.
 
 ## Awesome
