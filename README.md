@@ -90,6 +90,7 @@ A curated list of awesome frontend development resources
 - [color](https://github.com/Qix-/color) - 🌈 Javascript color conversion and manipulation library
 - [color-name](https://github.com/colorjs/color-name) - A JSON with color names.
 - [colornames](https://github.com/timoxley/colornames) - Map color names to HEX color values.
+- [everyone's design](https://everyonesdesign.pages.dev/) - Brand design-system reference: 76 public brand systems measured into color, type and radius tokens, downloadable as CSS variables and JSON, plus a shadcn/ui registry
 
 ## Command-line & Terminal Utilities
 - [blessed](https://github.com/chjj/blessed) - A high-level terminal interface library for node.js.
