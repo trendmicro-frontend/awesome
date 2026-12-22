@@ -222,6 +222,7 @@ A curated list of awesome frontend development resources
 - [cropperjs](https://github.com/fengyuanchen/cropperjs) - JavaScript image cropper.
 - [pixelmatch](https://github.com/mapbox/pixelmatch) - The smallest, simplest and fastest JavaScript pixel-level image comparison library.
 - [zooming](https://github.com/kingdido999/zooming) - Image zoom that makes sense. http://desmonding.me/zooming/
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
 
 ## Inversion of Control
 - [awilix](https://github.com/jeffijoe/awilix) - Extremely powerful Inversion of Control (IoC) container for Node.JS.
